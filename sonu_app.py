@@ -5,7 +5,7 @@ import io
 
 # --- 1. इंजन की सेटिंग (Sonu's Engine) ---
 # यहाँ चिंटू का असली दिमाग लगा है
-API_KEY = "AIzaSyCxoR5hpSsvV8_9ivZCZmvHEOf_BPYmY3Y" 
+API_KEY = st.secrets["GEMINI_API_KEY"]
 genai.configure(api_key=API_KEY)
 
 st.set_page_config(page_title="SM Photo Digital WORLD", layout="wide")
